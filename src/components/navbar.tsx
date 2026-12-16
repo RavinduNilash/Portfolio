@@ -100,6 +100,7 @@ export function Navbar() {
                   src="/Logo/logo-transparent.png"
                   alt="Portfolio Logo"
                   fill
+                  sizes="40px"
                   className="object-contain"
                   priority
                 />
@@ -142,7 +143,7 @@ export function Navbar() {
               aria-expanded={isMobileMenuOpen}
               aria-controls="mobile-nav-menu"
             >
-              <div className="relative w-6 h-6 flex items-center justify-center">
+              <span className="relative w-6 h-6 flex items-center justify-center">
                 <motion.span
                   initial={false}
                   animate={isMobileMenuOpen ? { rotate: 45, y: 0 } : { rotate: 0, y: -7 }}
@@ -161,7 +162,7 @@ export function Navbar() {
                   transition={{ duration: 0.25, ease: "easeInOut" }}
                   className="absolute block w-6 h-0.5 bg-primary-dark rounded-full origin-center"
                 />
-              </div>
+              </span>
             </motion.button>
 
             {/* Book A Call Button - Desktop */}

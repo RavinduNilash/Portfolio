@@ -1,3 +1,6 @@
+/* Enhanced serif font loading */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -307,9 +310,6 @@ html {
 .text-shadow-elegant {
   text-shadow: 0 0 30px rgba(26, 26, 26, 0.1);
 }
-
-/* Enhanced serif font loading */
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600&display=swap');
 
 /* Custom animation easing */
 .ease-elegant {

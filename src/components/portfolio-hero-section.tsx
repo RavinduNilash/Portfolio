@@ -196,6 +196,7 @@ export function PortfolioHeroSection() {
                     src="/me1.png"
                     alt="Ravindu Nilash - Software Engineer"
                     fill
+                    sizes="(max-width: 768px) 0px, 60vw"
                     className="hero-image object-contain object-bottom"
                     style={{
                       filter: 'contrast(1.1) brightness(0.95) saturate(0.9) sepia(0.1)',

@@ -90,15 +90,15 @@ export function AboutSection() {
               whileInView={{ opacity: 1 }}
               transition={{ delay: 0.5 }}
               viewport={{ once: true }}
-              className="relative text-primary-dark"
+              className="relative inline-block text-primary-dark"
             >
               Experiences
-              <motion.div
+              <motion.span
                 initial={{ scaleX: 0 }}
                 whileInView={{ scaleX: 1 }}
                 transition={{ duration: 0.8, delay: 0.7 }}
                 viewport={{ once: true }}
-                className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-primary-dark to-secondary-gray rounded-full"
+                className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-primary-dark to-secondary-gray rounded-full block"
               />
             </motion.span>
           </motion.h2>
@@ -135,6 +135,7 @@ export function AboutSection() {
               src="/me1.png"
               alt="Ravindu Nilash - Software Engineer"
               fill
+              sizes="280px"
               className="object-cover object-left-bottom"
               style={{
                 filter: 'contrast(1.05) brightness(0.98) saturate(0.95)',
@@ -202,15 +203,15 @@ export function AboutSection() {
                 My approach combines{" "}
                 <motion.span
                   whileHover={{ scale: 1.02 }}
-                  className="relative font-bold text-primary-dark cursor-default"
+                  className="relative inline-block font-bold text-primary-dark cursor-default"
                 >
                   technical expertise
-                  <motion.div
+                  <motion.span
                     initial={{ scaleX: 0 }}
                     whileInView={{ scaleX: 1 }}
                     transition={{ duration: 0.5, delay: 1.0 }}
                     viewport={{ once: true }}
-                    className="absolute bottom-0 left-0 right-0 h-[3px] bg-primary-dark rounded-full"
+                    className="absolute bottom-0 left-0 right-0 h-[3px] bg-primary-dark rounded-full block"
                   />
                 </motion.span>{" "}
                 with{" "}
@@ -257,10 +258,10 @@ export function AboutSection() {
                   className="group relative px-6 py-4 bg-gradient-to-r from-primary-dark/10 to-secondary-gray/5 text-primary-dark rounded-2xl text-base font-semibold border border-primary-dark/20 hover:border-primary-dark/40 transition-all duration-300 cursor-default hover:shadow-lg hover:shadow-primary-dark/10"
                 >
                   {tag}
-                  <motion.div
+                  <motion.span
                     initial={{ opacity: 0 }}
                     whileHover={{ opacity: 1 }}
-                    className="absolute inset-0 bg-primary-dark/5 rounded-2xl"
+                    className="absolute inset-0 bg-primary-dark/5 rounded-2xl block pointer-events-none"
                   />
                 </motion.span>
               ))}

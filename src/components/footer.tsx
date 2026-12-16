@@ -103,10 +103,10 @@ export function Footer() {
                     aria-label={label}
                   >
                     <Icon className="h-5 w-5 text-pure-white group-hover:scale-110 transition-transform duration-300" />
-                    <motion.div
+                    <motion.span
                       initial={{ opacity: 0 }}
                       whileHover={{ opacity: 1 }}
-                      className="absolute inset-0 bg-tertiary-light/10 rounded-xl"
+                      className="absolute inset-0 bg-tertiary-light/10 rounded-xl block pointer-events-none"
                     />
                   </motion.a>
                 ))}
@@ -257,10 +257,10 @@ export function Footer() {
               aria-label="Back to top"
             >
               <ArrowUp className="h-5 w-5 text-pure-white group-hover:-translate-y-1 transition-transform duration-300" />
-              <motion.div
+              <motion.span
                 initial={{ opacity: 0 }}
                 whileHover={{ opacity: 1 }}
-                className="absolute inset-0 bg-gradient-to-r from-secondary-gray to-tertiary-light/20 rounded-xl"
+                className="absolute inset-0 bg-gradient-to-r from-secondary-gray to-tertiary-light/20 rounded-xl block pointer-events-none"
               />
             </motion.button>
           </div>
