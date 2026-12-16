@@ -95,12 +95,12 @@
   
 
   
-  /* Legacy navbar styles - keeping for reference */
+  /* Fixed navbar height styles */
   .navbar-simple {
     height: 72px !important;
     min-height: 72px !important;
     max-height: 72px !important;
-    overflow: hidden !important;
+    overflow: visible !important;
   }
   
   .navbar-simple > div {
